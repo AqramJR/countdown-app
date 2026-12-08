@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">カウントダウン</string>
+    <string name="app_subtitle">指定日までの残り時間</string>
+    <string name="remaining_until">指定日まで</string>
+    <string name="finished_message">当日になりました</string>
+
+    <string name="status_connecting">更新中…</string>
+    <string name="status_live">オンライン · 更新済み</string>
+    <string name="status_offline">オフライン · 保存データ</string>
+    <string name="status_empty">保存された日付はまだありません</string>
+
+    <string name="refresh">更新</string>
+    <string name="copy">コピー</string>
+    <string name="copied">コピーしました</string>
+    <string name="target_date">%1$s</string>
+    <string name="hint_widget">ウィジェットを追加: ホーム画面を長押し → ウィジェット → カウントダウン</string>
+    <string name="hint_sync">アプリを開くと日付が自動で同期されます</string>
+
+    <string name="settings_title">設定</string>
+    <string name="settings_change_date">目標日を変更</string>
+    <string name="settings_view_format">表示形式</string>
+    <string name="settings_copy_format">コピー形式</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_theme">テーマ</string>
+    <string name="settings_reset_date">既定の日付に戻す</string>
+    <string name="settings_note">設定はこの端末にのみ保存されます。</string>
+    <string name="settings_saved">日付を保存しました</string>
+    <string name="settings_reset_done">既定の日付に戻しました</string>
+    <string name="settings_reset_title">既定の日付に戻しますか？</string>
+    <string name="settings_reset_message">この端末のカスタム日付が削除されます。</string>
+    <string name="settings_custom_badge">カスタム日付</string>
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+
+    <string name="widget_label">カウントダウン</string>
+    <string name="widget_description">指定日までのカウントダウン</string>
+    <string name="widget_open_app">アプリを開いてライブカウンターを表示</string>
+    <string name="widget_done">当日になりました</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_tap_hint">タップしてアプリを開く</string>
+
+    <plurals name="unit_year">
+        <item quantity="other">年</item>
+    </plurals>
+    <plurals name="unit_month">
+        <item quantity="other">ヶ月</item>
+    </plurals>
+    <plurals name="unit_week">
+        <item quantity="other">週間</item>
+    </plurals>
+    <plurals name="unit_day">
+        <item quantity="other">日</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="other">時間</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="other">分</item>
+    </plurals>
+    <plurals name="unit_second">
+        <item quantity="other">秒</item>
+    </plurals>
+
+    <string name="format_years">年のみ</string>
+    <string name="format_months">月のみ</string>
+    <string name="format_weeks">週のみ</string>
+    <string name="format_days">日のみ</string>
+    <string name="format_hours">時間のみ</string>
+    <string name="format_minutes">分のみ</string>
+    <string name="format_seconds">秒のみ</string>
+    <string name="format_years_months">年と月</string>
+    <string name="format_months_weeks">月と週</string>
+    <string name="format_weeks_days">週と日</string>
+    <string name="format_days_hours">日と時間</string>
+    <string name="format_hours_minutes">時間と分</string>
+    <string name="format_minutes_seconds">分と秒</string>
+    <string name="format_years_to_seconds">年 → 秒</string>
+    <string name="format_months_to_seconds">月 → 秒</string>
+    <string name="format_weeks_to_seconds">週 → 秒</string>
+    <string name="format_days_to_seconds">日 → 秒</string>
+    <string name="format_hours_to_seconds">時間 → 秒</string>
+
+    <string name="theme_midnight">ミッドナイト</string>
+    <string name="theme_aurora">オーロラ</string>
+    <string name="theme_sunset">サンセット</string>
+    <string name="theme_nord">ノール</string>
+    <string name="theme_daylight">デイライト</string>
+    <string name="theme_sakura">サクラ</string>
+
+    <string name="settings_background">背景</string>
+    <string name="settings_step">ポイントの間隔</string>
+    <string name="visual_off">オフ</string>
+    <string name="visual_dots">ドット</string>
+    <string name="visual_bars">バー</string>
+    <string name="visual_ring">リング</string>
+    <string name="visual_sparkle">きらめき</string>
+    <string name="visual_water">水</string>
+    <string name="step_second">秒</string>
+    <string name="step_minute">分</string>
+    <string name="step_hour">時間</string>
+    <string name="step_day">日</string>
+    <string name="fill_counts">%1$s / %2$s %3$s</string>
+    <string name="fill_percent">%1$d%% 達成</string>
+</resources>

@@ -1,0 +1,31 @@
+﻿node_modules/
+dist/
+.vite/
+*.local
+.env
+.env.local
+.DS_Store
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+android/.idea/
+android/captures/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Local build output kept out of the repo (the published copy lives in public/download)
+artifacts/
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Keep the published Android build (served as .zip because Firebase blocks .apk on Spark)
+!public/download/countdown-app.zip

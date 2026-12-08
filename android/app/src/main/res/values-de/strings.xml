@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Countdown</string>
+    <string name="app_subtitle">Verbleibende Zeit bis zum Datum</string>
+    <string name="remaining_until">bis zum Datum</string>
+    <string name="finished_message">Es ist so weit!</string>
+
+    <string name="status_connecting">Synchronisiere…</string>
+    <string name="status_live">Online · aktualisiert</string>
+    <string name="status_offline">Offline · gespeicherte Daten</string>
+    <string name="status_empty">Noch kein Datum gespeichert</string>
+
+    <string name="refresh">Aktualisieren</string>
+    <string name="copy">Kopieren</string>
+    <string name="copied">Kopiert</string>
+    <string name="target_date">%1$s</string>
+    <string name="hint_widget">Widget hinzufügen: Startbildschirm lange drücken → Widgets → Countdown</string>
+    <string name="hint_sync">Das Datum wird beim Öffnen der App synchronisiert</string>
+
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_change_date">Zieldatum ändern</string>
+    <string name="settings_view_format">Ansicht</string>
+    <string name="settings_copy_format">Kopierformat</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_theme">Design</string>
+    <string name="settings_reset_date">Standarddatum verwenden</string>
+    <string name="settings_note">Einstellungen werden nur auf diesem Gerät gespeichert.</string>
+    <string name="settings_saved">Datum gespeichert</string>
+    <string name="settings_reset_done">Standarddatum wiederhergestellt</string>
+    <string name="settings_reset_title">Standarddatum wiederherstellen?</string>
+    <string name="settings_reset_message">Das eigene Datum auf diesem Gerät wird gelöscht.</string>
+    <string name="settings_custom_badge">Eigenes Datum</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+
+    <string name="widget_label">Countdown</string>
+    <string name="widget_description">Live-Countdown bis zu deinem Datum</string>
+    <string name="widget_open_app">App für den Live-Countdown öffnen</string>
+    <string name="widget_done">Es ist so weit!</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_tap_hint">Tippen, um die App zu öffnen</string>
+
+    <string name="join_pair">" und "</string>
+    <string name="join_list">", "</string>
+
+    <plurals name="unit_year">
+        <item quantity="one">Jahr</item>
+        <item quantity="other">Jahre</item>
+    </plurals>
+    <plurals name="unit_month">
+        <item quantity="one">Monat</item>
+        <item quantity="other">Monate</item>
+    </plurals>
+    <plurals name="unit_week">
+        <item quantity="one">Woche</item>
+        <item quantity="other">Wochen</item>
+    </plurals>
+    <plurals name="unit_day">
+        <item quantity="one">Tag</item>
+        <item quantity="other">Tage</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="one">Stunde</item>
+        <item quantity="other">Stunden</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="one">Minute</item>
+        <item quantity="other">Minuten</item>
+    </plurals>
+    <plurals name="unit_second">
+        <item quantity="one">Sekunde</item>
+        <item quantity="other">Sekunden</item>
+    </plurals>
+
+    <string name="format_years">Nur Jahre</string>
+    <string name="format_months">Nur Monate</string>
+    <string name="format_weeks">Nur Wochen</string>
+    <string name="format_days">Nur Tage</string>
+    <string name="format_hours">Nur Stunden</string>
+    <string name="format_minutes">Nur Minuten</string>
+    <string name="format_seconds">Nur Sekunden</string>
+    <string name="format_years_months">Jahre und Monate</string>
+    <string name="format_months_weeks">Monate und Wochen</string>
+    <string name="format_weeks_days">Wochen und Tage</string>
+    <string name="format_days_hours">Tage und Stunden</string>
+    <string name="format_hours_minutes">Stunden und Minuten</string>
+    <string name="format_minutes_seconds">Minuten und Sekunden</string>
+    <string name="format_years_to_seconds">Jahre → Sekunden</string>
+    <string name="format_months_to_seconds">Monate → Sekunden</string>
+    <string name="format_weeks_to_seconds">Wochen → Sekunden</string>
+    <string name="format_days_to_seconds">Tage → Sekunden</string>
+    <string name="format_hours_to_seconds">Stunden → Sekunden</string>
+
+    <string name="theme_midnight">Mitternacht</string>
+    <string name="theme_aurora">Polarlicht</string>
+    <string name="theme_sunset">Sonnenuntergang</string>
+    <string name="theme_nord">Norden</string>
+    <string name="theme_daylight">Tageslicht</string>
+    <string name="theme_sakura">Sakura</string>
+
+    <string name="settings_background">Hintergrund</string>
+    <string name="settings_step">Ein Punkt je</string>
+    <string name="visual_off">Aus</string>
+    <string name="visual_dots">Punkte</string>
+    <string name="visual_bars">Balken</string>
+    <string name="visual_ring">Ring</string>
+    <string name="visual_sparkle">Funken</string>
+    <string name="visual_water">Wasser</string>
+    <string name="step_second">Sekunde</string>
+    <string name="step_minute">Minute</string>
+    <string name="step_hour">Stunde</string>
+    <string name="step_day">Tag</string>
+    <string name="fill_counts">%1$s / %2$s %3$s</string>
+    <string name="fill_percent">%1$d%% gefüllt</string>
+</resources>

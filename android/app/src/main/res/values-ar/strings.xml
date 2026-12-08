@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">العد التنازلي</string>
+    <string name="app_subtitle">الوقت المتبقي حتى الموعد</string>
+    <string name="remaining_until">متبقٍ حتى الموعد</string>
+    <string name="finished_message">حان الموعد</string>
+
+    <string name="status_connecting">جارٍ التحديث…</string>
+    <string name="status_live">متصل · محدَّث</string>
+    <string name="status_offline">أوفلاين · بيانات محفوظة</string>
+    <string name="status_empty">لا يوجد موعد محفوظ بعد</string>
+
+    <string name="refresh">تحديث</string>
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="target_date">%1$s</string>
+    <string name="hint_widget">أضف الودجت: اضغط مطوّلاً على الشاشة الرئيسية ← الودجت ← العد التنازلي</string>
+    <string name="hint_sync">الموعد يُحدَّث تلقائياً عند فتح التطبيق</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_change_date">تغيير تاريخ الموعد</string>
+    <string name="settings_view_format">طريقة العرض</string>
+    <string name="settings_copy_format">صيغة النسخ</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_reset_date">استخدام الموعد الافتراضي</string>
+    <string name="settings_note">الإعدادات تُحفظ على هذا الجهاز فقط.</string>
+    <string name="settings_saved">تم حفظ الموعد</string>
+    <string name="settings_reset_done">تمت استعادة الموعد الافتراضي</string>
+    <string name="settings_reset_title">استعادة الموعد الافتراضي؟</string>
+    <string name="settings_reset_message">سيُحذف التاريخ المخصص على هذا الجهاز والعودة إلى الموعد المنشور.</string>
+    <string name="settings_custom_badge">موعد مخصص</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="widget_label">العد التنازلي</string>
+    <string name="widget_description">الوقت المتبقي حتى الموعد المحدد</string>
+    <string name="widget_open_app">افتح التطبيق للعدّاد المباشر</string>
+    <string name="widget_done">حان الموعد</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_tap_hint">اضغط لفتح التطبيق</string>
+
+    <string name="join_pair">" و"</string>
+    <string name="join_list">" و"</string>
+
+    <plurals name="unit_year">
+        <item quantity="zero">سنة</item>
+        <item quantity="one">سنة</item>
+        <item quantity="two">سنة</item>
+        <item quantity="few">سنوات</item>
+        <item quantity="many">سنة</item>
+        <item quantity="other">سنة</item>
+    </plurals>
+    <plurals name="unit_month">
+        <item quantity="zero">شهر</item>
+        <item quantity="one">شهر</item>
+        <item quantity="two">شهر</item>
+        <item quantity="few">أشهر</item>
+        <item quantity="many">شهر</item>
+        <item quantity="other">شهر</item>
+    </plurals>
+    <plurals name="unit_week">
+        <item quantity="zero">أسبوع</item>
+        <item quantity="one">أسبوع</item>
+        <item quantity="two">أسبوع</item>
+        <item quantity="few">أسابيع</item>
+        <item quantity="many">أسبوع</item>
+        <item quantity="other">أسبوع</item>
+    </plurals>
+    <plurals name="unit_day">
+        <item quantity="zero">يوم</item>
+        <item quantity="one">يوم</item>
+        <item quantity="two">يوم</item>
+        <item quantity="few">أيام</item>
+        <item quantity="many">يوم</item>
+        <item quantity="other">يوم</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="zero">ساعة</item>
+        <item quantity="one">ساعة</item>
+        <item quantity="two">ساعة</item>
+        <item quantity="few">ساعات</item>
+        <item quantity="many">ساعة</item>
+        <item quantity="other">ساعة</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="zero">دقيقة</item>
+        <item quantity="one">دقيقة</item>
+        <item quantity="two">دقيقة</item>
+        <item quantity="few">دقائق</item>
+        <item quantity="many">دقيقة</item>
+        <item quantity="other">دقيقة</item>
+    </plurals>
+    <plurals name="unit_second">
+        <item quantity="zero">ثانية</item>
+        <item quantity="one">ثانية</item>
+        <item quantity="two">ثانية</item>
+        <item quantity="few">ثوانٍ</item>
+        <item quantity="many">ثانية</item>
+        <item quantity="other">ثانية</item>
+    </plurals>
+
+    <string name="format_years">سنوات فقط</string>
+    <string name="format_months">أشهر فقط</string>
+    <string name="format_weeks">أسابيع فقط</string>
+    <string name="format_days">أيام فقط</string>
+    <string name="format_hours">ساعات فقط</string>
+    <string name="format_minutes">دقائق فقط</string>
+    <string name="format_seconds">ثوانٍ فقط</string>
+    <string name="format_years_months">سنوات وأشهر</string>
+    <string name="format_months_weeks">أشهر وأسابيع</string>
+    <string name="format_weeks_days">أسابيع وأيام</string>
+    <string name="format_days_hours">أيام وساعات</string>
+    <string name="format_hours_minutes">ساعات ودقائق</string>
+    <string name="format_minutes_seconds">دقائق وثوانٍ</string>
+    <string name="format_years_to_seconds">سنوات إلى ثوانٍ</string>
+    <string name="format_months_to_seconds">أشهر إلى ثوانٍ</string>
+    <string name="format_weeks_to_seconds">أسابيع إلى ثوانٍ</string>
+    <string name="format_days_to_seconds">أيام إلى ثوانٍ</string>
+    <string name="format_hours_to_seconds">ساعات إلى ثوانٍ</string>
+
+    <string name="theme_midnight">منتصف الليل</string>
+    <string name="theme_aurora">الشفق القطبي</string>
+    <string name="theme_sunset">الغروب</string>
+    <string name="theme_nord">الشمال</string>
+    <string name="theme_daylight">النهار</string>
+    <string name="theme_sakura">ساكورا</string>
+
+    <string name="settings_background">الخلفية</string>
+    <string name="settings_step">أضف نقطة كل</string>
+    <string name="visual_off">إيقاف</string>
+    <string name="visual_dots">نقاط</string>
+    <string name="visual_bars">أعمدة</string>
+    <string name="visual_ring">حلقة</string>
+    <string name="visual_sparkle">نجوم</string>
+    <string name="visual_water">ماء</string>
+    <string name="step_second">ثانية</string>
+    <string name="step_minute">دقيقة</string>
+    <string name="step_hour">ساعة</string>
+    <string name="step_day">يوم</string>
+    <string name="fill_counts">%1$s / %2$s %3$s</string>
+    <string name="fill_percent">مكتمل %1$d%%</string>
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">倒计时</string>
+    <string name="app_subtitle">距离目标日期的时间</string>
+    <string name="remaining_until">距离目标日期</string>
+    <string name="finished_message">时间到了</string>
+
+    <string name="status_connecting">同步中…</string>
+    <string name="status_live">在线 · 已更新</string>
+    <string name="status_offline">离线 · 已保存数据</string>
+    <string name="status_empty">还没有保存的日期</string>
+
+    <string name="refresh">刷新</string>
+    <string name="copy">复制</string>
+    <string name="copied">已复制</string>
+    <string name="target_date">%1$s</string>
+    <string name="hint_widget">添加小组件：长按桌面 → 小组件 → 倒计时</string>
+    <string name="hint_sync">打开应用时会自动同步日期</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_change_date">更改目标日期</string>
+    <string name="settings_view_format">显示格式</string>
+    <string name="settings_copy_format">复制格式</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_reset_date">恢复默认日期</string>
+    <string name="settings_note">设置仅保存在此设备上。</string>
+    <string name="settings_saved">日期已保存</string>
+    <string name="settings_reset_done">已恢复默认日期</string>
+    <string name="settings_reset_title">恢复默认日期？</string>
+    <string name="settings_reset_message">此设备上的自定义日期将被删除。</string>
+    <string name="settings_custom_badge">自定义日期</string>
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+
+    <string name="widget_label">倒计时</string>
+    <string name="widget_description">到目标日期的倒计时</string>
+    <string name="widget_open_app">打开应用查看实时倒计时</string>
+    <string name="widget_done">时间到了</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_tap_hint">点击打开应用</string>
+
+    <plurals name="unit_year">
+        <item quantity="other">年</item>
+    </plurals>
+    <plurals name="unit_month">
+        <item quantity="other">个月</item>
+    </plurals>
+    <plurals name="unit_week">
+        <item quantity="other">周</item>
+    </plurals>
+    <plurals name="unit_day">
+        <item quantity="other">天</item>
+    </plurals>
+    <plurals name="unit_hour">
+        <item quantity="other">小时</item>
+    </plurals>
+    <plurals name="unit_minute">
+        <item quantity="other">分钟</item>
+    </plurals>
+    <plurals name="unit_second">
+        <item quantity="other">秒</item>
+    </plurals>
+
+    <string name="format_years">仅年</string>
+    <string name="format_months">仅月</string>
+    <string name="format_weeks">仅周</string>
+    <string name="format_days">仅天</string>
+    <string name="format_hours">仅小时</string>
+    <string name="format_minutes">仅分钟</string>
+    <string name="format_seconds">仅秒</string>
+    <string name="format_years_months">年和月</string>
+    <string name="format_months_weeks">月和周</string>
+    <string name="format_weeks_days">周和天</string>
+    <string name="format_days_hours">天和小时</string>
+    <string name="format_hours_minutes">小时和分钟</string>
+    <string name="format_minutes_seconds">分钟和秒</string>
+    <string name="format_years_to_seconds">年 → 秒</string>
+    <string name="format_months_to_seconds">月 → 秒</string>
+    <string name="format_weeks_to_seconds">周 → 秒</string>
+    <string name="format_days_to_seconds">天 → 秒</string>
+    <string name="format_hours_to_seconds">小时 → 秒</string>
+
+    <string name="theme_midnight">午夜</string>
+    <string name="theme_aurora">极光</string>
+    <string name="theme_sunset">日落</string>
+    <string name="theme_nord">北欧</string>
+    <string name="theme_daylight">日光</string>
+    <string name="theme_sakura">樱花</string>
+
+    <string name="settings_background">背景效果</string>
+    <string name="settings_step">每个点代表</string>
+    <string name="visual_off">关闭</string>
+    <string name="visual_dots">圆点</string>
+    <string name="visual_bars">条形</string>
+    <string name="visual_ring">圆环</string>
+    <string name="visual_sparkle">星光</string>
+    <string name="visual_water">水波</string>
+    <string name="step_second">秒</string>
+    <string name="step_minute">分钟</string>
+    <string name="step_hour">小时</string>
+    <string name="step_day">天</string>
+    <string name="fill_counts">%1$s / %2$s %3$s</string>
+    <string name="fill_percent">%1$d%% 已完成</string>
+</resources>

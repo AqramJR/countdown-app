@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Countdown" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+    </style>
+
+    <!-- The date picker is a platform dialog: give it a dark and a light style so
+         its day numbers stay readable on every runtime theme. -->
+    <style name="Theme.Countdown.DatePickerDark" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">#7DD3FC</item>
+        <item name="colorAccent">#7DD3FC</item>
+        <item name="android:textColorPrimary">#EEF2FF</item>
+        <item name="android:textColorSecondary">#93A0C4</item>
+        <item name="android:windowBackground">#0A0F26</item>
+        <item name="android:colorBackground">#0A0F26</item>
+    </style>
+
+    <style name="Theme.Countdown.DatePickerLight" parent="Theme.MaterialComponents.Light.Dialog.Alert">
+        <item name="colorPrimary">#4F46E5</item>
+        <item name="colorAccent">#4F46E5</item>
+        <item name="android:textColorPrimary">#0D1730</item>
+        <item name="android:textColorSecondary">#5A6A8C</item>
+        <item name="android:windowBackground">#F7F9FF</item>
+        <item name="android:colorBackground">#F7F9FF</item>
+    </style>
+</resources>
