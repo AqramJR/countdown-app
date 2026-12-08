@@ -1,159 +1,165 @@
-# العد التنازلي — موقع + تطبيق أندرويد + Widget
+# Countdown — Website + Android App + Widget
 
-عدّاد تنازلي بسيط حتى تاريخ محدد. يعمل كموقع على الموبايل والكمبيوتر، وكتطبيق أندرويد
-أصلي (Kotlin) مع ودجت على الشاشة الرئيسية.
+A simple countdown to a chosen date. It runs as a mobile/desktop website, as a
+native Android app (Kotlin), and as a home-screen widget.
 
-- **الموقع:** https://countdownapp-d6db8.web.app
-- **الموعد الحالي:** يُقرأ من `public/config.json` (منشور على Firebase Hosting)
-- **تحميل التطبيق:** https://countdownapp-d6db8.web.app/download/countdown-app.zip
-  (ينزل باسم `countdown-app.apk`)
+- **Live site:** https://countdownapp-d6db8.web.app
+- **Current target date:** read from `public/config.json` (served by Firebase Hosting)
+- **Android download:** https://countdownapp-d6db8.web.app/download/countdown-app.zip
+  (saved as `countdown-app.apk`)
 
-## الميزات
+## Features
 
-| الميزة | التفاصيل |
+| Feature | Details |
 | --- | --- |
-| ١٨ صيغة عرض | سنوات / أشهر / أسابيع / أيام / ساعات / دقائق / ثوانٍ، وأزواج: سنوات وأشهر، أشهر وأسابيع، أسابيع وأيام، أيام وساعات، ساعات ودقائق، دقائق وثوانٍ، وسلاسل كاملة حتى الثواني: سنوات→ثوانٍ، أشهر→ثوانٍ، أسابيع→ثوانٍ، أيام→ثوانٍ، ساعات→ثوانٍ |
-| زر نسخ | ينسخ العدّاد نصّاً جاهزاً، وبصيغة نسخ منفصلة عن صيغة العرض (تظهر معاينة داخل الإعدادات) |
-| ٦ لغات | English (افتراضي) · العربية · Español · Deutsch · 日本語 · 中文 — مع اتجاه RTL تلقائي للعربية |
-| ٦ مظاهر | Midnight · Aurora · Sunset · Nord · Daylight · Sakura (اثنان فاتحان) |
-| خلفيات متحركة | ٥ أنماط تملأ الشاشة تدريجياً حتى اكتمالها عند الصفر: نقاط · أعمدة · حلقة · نجوم · ماء — نقطة واحدة لكل وحدة بالضبط (ثانية/دقيقة/ساعة/يوم) بدون أي تقسيم، حتى لو بلغت ملايين النقاط |
-| يفضّل الجهاز | كل ما سبق يُحفظ محلياً في المتصفح (`localStorage`) وفي التطبيق (`SharedPreferences`) |
+| 18 display formats | Years / months / weeks / days / hours / minutes / seconds, and pairs: years+months, months+weeks, weeks+days, days+hours, hours+minutes, minutes+seconds, plus full chains down to seconds: years→seconds, months→seconds, weeks→seconds, days→seconds, hours→seconds |
+| Copy button | Copies ready-to-paste text using its own copy format, independent of the display format (with a live preview in Settings) |
+| 6 languages | English (default) · العربية · Español · Deutsch · 日本語 · 中文 — automatic RTL for Arabic |
+| 6 themes | Midnight · Aurora · Sunset · Nord · Daylight · Sakura (two light themes) |
+| Animated background | 5 patterns that fill the screen as the countdown reaches zero: dots · bars · ring · sparkles · water — one mark per unit (second / minute / hour / day) with no scaling, even at millions of marks |
+| Per-device preferences | Everything above is stored locally: `localStorage` on the web, `SharedPreferences` on Android |
 
-## المكوّنات
+## Project layout
 
-| المجلد | الوصف |
+| Folder | Description |
 | --- | --- |
-| `src/` | موقع Vite + React + PWA (يعمل أوفلاين، قابل للتثبيت على الموبايل) |
-| `public/config.json` | الموعد والعنوان — المصدر الوحيد للبيانات |
-| `android/` | تطبيق أندرويد أصلي + ودجت (Kotlin، بدون Flutter) |
-| `tools/` | سكربتات تغيير التاريخ وتوليد الأيقونات |
+| `src/` | Vite + React + PWA site (offline-capable, installable on mobile) |
+| `public/config.json` | Target date and title — the single source of data |
+| `android/` | Native Android app + widget (Kotlin, no Flutter) |
+| `tools/` | Date-helper and icon-generation scripts |
 
-## تغيير الموعد
+## Changing the date
 
-### من داخل التطبيق (الأسهل)
+### From the app (easiest)
 
-أيقونة ⚙️ أعلى الشاشة → **الإعدادات**، ومنها:
+Gear icon ⚙️ at the top → **Settings**:
 
-| الخيار | الوظيفة |
+| Option | What it does |
 | --- | --- |
-| تغيير تاريخ الموعد | تقويم لتعديل الموعد (فوري في العدّاد والودجت) |
-| طريقة العرض | الصيغ الـ18 لطريقة حساب وعرض الوقت |
-| صيغة النسخ | الصيغة التي يستخدمها زر النسخ |
-| اللغة | ٦ لغات، والتغيير يعيد تحميل الواجهة والودجت |
-| المظهر | ٦ مظاهر تُطبَّق على الشاشة والودجت |
-| الخلفية | نمط التعبئة البصرية: إيقاف · نقاط · أعمدة · حلقة · نجوم · ماء |
-| أضف نقطة كل | الوحدة التي تزيد علامة واحدة: ثانية · دقيقة · ساعة · يوم |
-| استخدام الموعد الافتراضي | يرجّع تاريخ الموقع المنشور |
+| Change target date | Calendar picker (applies immediately to the counter and the widget) |
+| Display format | The 18 ways of calculating and showing the remaining time |
+| Copy format | The format used by the Copy button |
+| Language | 6 languages; switching reloads the UI and refreshes the widget |
+| Theme | 6 palettes applied to the screen and the widget |
+| Background | Visual fill style: off · dots · bars · ring · sparkles · water |
+| Add a point every | Unit that adds one mark: second · minute · hour · day |
+| Use default date | Restores the date published on the site |
 
-كل هذه الإعدادات تُحفظ على الجهاز فقط.
+All of these settings are stored on the device only.
 
-### من الموقع
+### From the website
 
-أيقونة ⚙️ أعلى الصفحة → نفس الخيارات (تاريخ، عرض، نسخ، لغة، مظهر، خلفية، وحدة النقطة) → **حفظ**
-(يُحفظ في المتصفح على هذا الجهاز).
+Gear icon ⚙️ at the top of the page → the same options (date, display format,
+copy format, language, theme, background, mark unit) → **Save**
+(stored in the browser on that device).
 
-### من جهاز الكمبيوتر (تغيير للجميع)
+### From a computer (applies to everyone)
 
 ```bash
-npm run set-date -- "2027-08-25"                 # منتصف ليل 25 أغسطس
-npm run set-date -- "2027-08-25 09:30"           # مع وقت محدد
-npm run set-date -- "2027-08-25" --deploy        # تحديث ثم نشر الموقع فوراً
+npm run set-date -- "2027-08-25"                 # midnight, 25 August
+npm run set-date -- "2027-08-25 09:30"           # with a specific time
+npm run set-date -- "2027-08-25" --deploy        # update and deploy immediately
 ```
 
-بعد النشر: الموقع يحدّث نفسه خلال دقيقة، والتطبيق عند فتحه، والودجت كل 15 دقيقة.
+After deploying, the site picks the new date up within a minute, the app on
+launch, and the widget every 15 minutes.
 
-### استعادة الموعد المنشور
+### Restoring the published date
 
-من إعدادات التطبيق أو الموقع: **استعادة الافتراضي**.
+In the app or site settings choose **Use default date**.
 
-الحقول المدعومة في `config.json`:
+Supported fields in `config.json`:
 
 ```json
 {
-  "title": "العنوان الظاهر",
-  "subtitle": "سطر توضيحي",
+  "title": "Visible title",
+  "subtitle": "Supporting line",
   "targetDate": "2027-01-01T00:00:00+02:00",
   "startDate": "2026-10-01T00:00:00+02:00",
   "updatedAt": "2026-10-28T00:00:00+02:00"
 }
 ```
 
-`startDate` اختياري، ويُستخدم لشريط التقدّم.
+`startDate` is optional and is used for the progress fill.
 
-## الموقع
+## Website
 
 ```bash
 npm install
-npm run dev      # تطوير
-npm run build    # بناء إلى dist/
-npm run deploy   # بناء + نشر على Firebase Hosting
+npm run dev      # development
+npm run build    # build to dist/
+npm run deploy   # build + deploy to Firebase Hosting
 ```
 
-## تطبيق الأندرويد
+## Android app
 
-### التحميل من الموقع (الطريقة الأسهل)
+### Install from the website (easiest)
 
-يظهر زر **تثبيت** أسفل العدّاد في صفحة الموقع، وينزّل نفس ملف الـ APK المنشور:
+The **Install** button under the counter downloads the published APK:
 
 ```
 https://countdownapp-d6db8.web.app/download/countdown-app.zip
 ```
 
-> **لماذا `.zip`؟** خطة Firebase المجانية (Spark) ترفض رفع الملفات التنفيذية
-> (`.apk`). لذلك يُرفع نفس الملف باسم محايد، والموقع يرسله للهاتف باسم
-> `countdown-app.apk` عبر `Content-Disposition`، فيُثبَّت مباشرة بدون فك الضغط.
+> **Why `.zip`?** The free Firebase plan (Spark) rejects executable uploads
+> (`.apk`). The same bytes are published under a neutral name, and the site
+> serves them to the phone as `countdown-app.apk` via `Content-Disposition`,
+> so it installs directly with no unzip step.
 
-`tools\build-apk.ps1` ينسخ الـ APK تلقائياً إلى `public/download/countdown-app.zip`
-بعد كل بناء، فيكفي بعدها:
+`tools\build-apk.ps1` copies the APK to `public/download/countdown-app.zip`
+after every build, so publishing is just:
 
 ```powershell
 npm run deploy
 ```
 
-### بناء سحابي (بدون تثبيت أي شيء على الجهاز)
+### Cloud build (nothing installed locally)
 
-الملف `.github/workflows/android.yml` يبني الـ APK على GitHub Actions:
+`.github/workflows/android.yml` builds the APK on GitHub Actions:
 
-1. ارفع مجلد المشروع إلى مستودع GitHub.
-2. من تبويب **Actions** شغّل `Build Android APK`.
-3. نزّل `countdown-debug-apk` من أسفل صفحة التشغيل (ملف `app-debug.apk`).
-4. انقل الملف إلى الهاتف وثبّته (اسمح بـ "تثبيت من مصادر غير معروفة").
+1. Push the project to GitHub.
+2. Open the **Actions** tab and run **Build Android APK**.
+3. Download the `countdown-debug-apk` artifact (`app-debug.apk`).
+4. Copy it to the phone and install (allow "install from unknown sources").
 
-### بناء محلي (اختياري، يحتاج Android SDK + JDK 17)
-
-هذا الجهاز يحتوي على أدوات محمولة في `C:\Users\AQRAM\android-toolchain`
-(JDK 17 + Android SDK + Gradle، بحدود 1 جيجابايت فقط — بدون Android Studio أو Flutter):
+### Local build (optional; needs Android SDK + JDK 17)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tools\build-apk.ps1
 ```
 
-الناتج: `artifacts/countdown-app-debug.apk` (النسخة المبنية حالياً موجودة هناك).
+Output: `artifacts/countdown-app-debug.apk`.
 
-أو يدوياً:
+Or manually:
 
 ```bash
 cd android
 gradle assembleDebug
-# الناتج: app/build/outputs/apk/debug/app-debug.apk
+# output: app/build/outputs/apk/debug/app-debug.apk
 ```
 
-### إضافة الودجت
+### Adding the widget
 
-بعد التثبيت: اضغط مطوّلاً على الشاشة الرئيسية ← **الودجت** ← **العد التنازلي**.
-الودجت يعرض الوقت بنفس **طريقة العرض** و**اللغة** و**المظهر** المختارة داخل التطبيق
-(تخطيط RTL للعربية)، ويحدّث نفسه كل 15 دقيقة وعند فتح التطبيق. اضغط عليه لفتح العدّاد.
+After installing: long-press the home screen → **Widgets** → **Countdown**.
+The widget shows the time using the same **display format**, **language** and
+**theme** chosen in the app (RTL layout for Arabic), refreshes every 15 minutes
+and when the app opens. Tap it to open the counter.
 
-## ملاحظات تقنية
+## Technical notes
 
-- **لا توجد قاعدة بيانات:** إنشاء قاعدة Firestore الافتراضية في هذا المشروع يتطلب تفعيل
-  الفواتير (بطاقة بنكية). لذلك تُقرأ البيانات من ملف JSON مستضاف على Firebase Hosting،
-  بنفس النتيجة وبدون أي تكلفة. لو فعّلت الفواتير لاحقاً يمكن التحويل إلى Firestore.
-- التطبيق يخزّن آخر إعداد ناجح محلياً، لذلك يعمل أوفلاين ويعرض بيانات صحيحة.
-- عدّاد الخلفية دقيق: نقطة واحدة لكل وحدة. عندما يتجاوز العدد عشرات الآلاف (مثل الثواني
-  في سنة = ٣١٫٥ مليون نقطة) يرسمها الموقع/التطبيق كحقل نقاط كثيف على Canvas بدل DOM،
-  فلا يتجمد ولا يقسّم العدد.
-- `android/app` لا يحتوي `google-services.json` لأنه لا يستخدم Firebase SDK حالياً.
-- كرت العدّاد في التطبيق زجاجي: يلتقط الخلفية المتحركة خلفه، يموّهها (blur) ثم يرسمها،
-  لذلك تبقى الأرقام مقروءة فوق النقاط/الماء. نافذة الإعدادات مبنية بالكامل من ألوان
-  الثيم النشط (لا تعتمد على ثيم النظام الفاتح) حتى لا تظهر صفوف غير مرئية.
+- **No database:** enabling the default Firestore instance on this project
+  requires billing (a bank card), so data is read from a JSON file hosted on
+  Firebase Hosting — same result, no cost. If billing is enabled later, it can
+  be migrated to Firestore.
+- The app caches the last successful configuration locally, so it works offline
+  and still shows correct data.
+- The background counter is exact: one mark per unit. Above tens of thousands of
+  marks (a year of seconds is 31,536,000) the site/app draws a dense dot field
+  on Canvas instead of DOM nodes, so it never freezes and never divides the count.
+- `android/app` has no `google-services.json` because it does not use the
+  Firebase SDK yet.
+- The app's counter card is frosted glass: it samples the animated background
+  behind it, blurs it and paints that as glass, keeping the numbers readable over
+  dots or water. The settings dialog is built entirely from the active theme
+  colours (it does not trust the light platform theme), so no row can end up
+  invisible.
